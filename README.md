@@ -5,7 +5,7 @@ Desenvolvo aplicações web com TypeScript, React, NestJS, Vue.js, Prisma e Post
 
 ## Habilidades
 
-- **Web:** React, Vue.js, TypeScript, NestJS, Node.js, Prisma e PostgreSQL
+- **Web:** React, Vue 3, TypeScript, NestJS, Node.js, Prisma e PostgreSQL
 - **Infra e ferramentas:** Docker, Git, GitHub Actions, Linux e Windows
 - **Embarcados:** ESP32 e Arduino, com PlatformIO. Já trabalhei com BLE, ESP-NOW, sensores I2C e drivers de motor
 - **Eletrônica e suporte de TI:** Diagnóstico avançados e reparo de placas e equipamentos, manutenção de computadores e periféricos em geral
